@@ -20,7 +20,7 @@
       <h1>Support</h1>
       <p class="intro">Set up your first sunrise or troubleshoot an existing plan.</p>
       <nav class="contents" aria-label="On this page">
-        <a href="#setup">Set up a sunrise</a><a href="#manage">Manage a plan</a><a href="#demo">Try Demo Mode</a><a href="#troubleshoot">Troubleshoot</a><a href="#permissions">Fix a permissions error</a>
+        <a href="#setup">Set up a sunrise</a><a href="#manage">Manage a plan</a><a href="#import">Find existing plans</a><a href="#demo">Try Demo Mode</a><a href="#troubleshoot">Check a missing plan</a><a href="#permissions">Home permissions</a>
       </nav>
       <section id="setup">
         <h2>Set up a sunrise</h2>
@@ -36,22 +36,38 @@
         <h2>Manage a plan</h2>
         <ul>
           <li><strong>Edit</strong> a plan by tapping its row, making your changes, and tapping <strong>Save</strong>.</li>
-          <li><strong>Pause</strong> or resume a plan with its switch on the main screen.</li>
-          <li><strong>Delete</strong> a plan by opening it, scrolling down, and confirming <strong>Delete Plan</strong>. This removes the automations and scenes the app created for that plan.</li>
+          <li><strong>Pause</strong> or resume a plan with its switch on the main screen. For an imported plan, open the plan, change <strong>Enabled</strong>, then tap <strong>Save</strong>.</li>
+          <li><strong>Delete for everyone in this home</strong> a plan by opening it, scrolling down, and confirming <strong>Delete Plan</strong>. This removes the automations and scenes the app created for that plan.</li>
           <li><strong>Stop a running sunrise</strong> by turning the light off. The remaining steps only run while the light is on. The next scheduled sunrise can still start when the plan is enabled.</li>
         </ul>
+      </section>
+      <section id="import">
+        <h2>Find existing plans in Apple Home</h2>
+        <p>After reinstalling Sunrise Alarm or joining a shared home, tap <strong>Continue</strong> on the introduction, then <strong>Connect Apple Home</strong> if prompted. Look for <strong>Imported from Apple Home</strong>. Sunrise Alarm can recognize complete sets of matching scenes and automations. The original custom title may be unavailable.</p>
+        <p>Home administrators can adjust the wake time, repeat days and duration of eligible imported plans. These changes apply to everyone in the home. A plan stays read-only if another automation uses its scenes or you lack administrator access.</p>
+        <p><strong>While Sunrise Alarm is making changes</strong>, keep your iPhone or iPad unlocked and the app open until the progress message disappears. This can take a few minutes. If a change stops partway through, check the plan in Home and follow the recovery instructions in Sunrise Alarm.</p>
+        <p><strong>On other devices</strong>, changes can take hours to appear. You can close the app once the action finishes. Check the same home in Apple Home and choose <strong>… → Sync with Home</strong> in Sunrise Alarm. Refreshing shows what Apple Home currently reports on this device.</p>
       </section>
       <section id="demo">
         <h2>Try Demo Mode</h2>
         <p>From the main screen, open the <strong>…</strong> menu and tap <strong>Try Demo Mode</strong>. Edit <strong>Morning Light</strong> or create a plan with a sample light. Tap <strong>Exit Demo</strong> to return to your plans. Demo changes reset when you exit.</p>
       </section>
       <section id="troubleshoot">
-        <h2>Troubleshoot Apple Home</h2>
+        <h2>Check a missing or incomplete plan</h2>
+        <p>Sunrise Alarm checks saved plans and previously imported plans when you open the app. A last known plan is a local reminder. It may no longer run. If you rely on it to wake up, set a backup alarm until you can verify the schedule.</p>
+        <ol>
+          <li><strong>Waiting for plan data</strong> means the app cannot verify the plan yet. Check Home access, the selected home, the light and the home hub. If Home is still loading, wait and sync again.</li>
+          <li><strong>Plan looks incomplete</strong> means some details are still visible. Check your scenes and automations in Home. Leave them in place while you investigate. Sunrise Alarm blocks saving another copy when it detects remaining items or a conflict.</li>
+          <li><strong>Plan not found in Apple Home</strong> can also happen while changes are syncing. Check with other residents before recreating a plan they may have removed intentionally. If the original is gone and you want it back, choose <strong>Save Again</strong> and confirm <strong>Create Plan in Apple Home</strong>. This creates new scenes and automations. The option only appears when the app can check for conflicts and verify permission.</li>
+          <li><strong>Remove from App</strong> followed by <strong>Remove Local Copy</strong> forgets the entry on this device only. Any remaining automations can still run. A complete plan may appear again if Apple Home reports it later.</li>
+        </ol>
+        <p>If you reinstalled the app, it can only discover plans still recognizable in Home. A device that never saw the complete plan may have no local details to restore.</p>
+        <h2>Connection and setup</h2>
         <ul>
           <li>If your light is missing, check that it supports dimming and color control in the Home app. Confirm that Sunrise Alarm has Home access in Settings.</li>
           <li>If you cannot save, check that your home hub is connected, that your Home permissions allow automation edits, and that the chosen light has no other plan on those days.</li>
           <li>If the main screen asks you to sync, use <strong>… → Sync with Home</strong>. <strong>Home Diagnostics</strong> in the same menu can help identify missing scenes or automations.</li>
-          <li>Before you uninstall, delete your real plans in Sunrise Alarm. For any that remain afterward, use the Apple Home app to remove the corresponding Sunrise Alarm automations and scenes.</li>
+          <li>Uninstalling Sunrise Alarm leaves your Home automations in place. Keep working scenes and automations intact when troubleshooting. Reinstalling can remove local titles and recovery details.</li>
         </ul>
       </section>
       <section id="permissions">
@@ -62,7 +78,7 @@
           <li>If someone else owns that home, ask them to open the <strong>Home</strong> app, tap <strong>… → Home Settings</strong>, and select your name under <strong>People</strong>. Have them turn on <strong>Add and Edit Accessories</strong> for your account.</li>
           <li>Return to Sunrise Alarm and try saving the plan again.</li>
         </ol>
-        <p><strong>Still seeing the error?</strong> Try saving a time-based automation for the same light in the Apple Home app. If that works and Sunrise Alarm still shows the error, contact support and mention that you could save the automation in Apple Home.</p>
+        <p><strong>Still seeing the error?</strong> Check whether you can edit automations in Home. Contact support if the error continues.</p>
         <p><a href="https://support.apple.com/en-us/102386">Learn more about shared home permissions in Apple Home</a></p>
       </section>
       <section class="contact">
